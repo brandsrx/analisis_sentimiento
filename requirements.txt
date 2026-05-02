@@ -1,0 +1,16 @@
+# --- Core Data Handling ---
+numpy==2.4.4
+pandas==3.0.2
+
+# --- NLP & Preprocessing ---
+spacy==3.8.14[cite: 1]
+nltk==3.9.4[cite: 1]
+# Modelo de spaCy en español
+es_core_news_sm @ https://github.com/explosion/spacy-models/releases/download/es_core_news_sm-3.8.0/es_core_news_sm-3.8.0-py3-none-any.whl#sha256=e451a83d6df79b87e9eed0cb553f03e99e36a3bab18a7b79f0dcfd1fdf875e12[cite: 1]
+
+# --- Machine Learning ---
+scikit-learn==1.8.0[cite: 1]
+
+# --- Visualization ---
+matplotlib==3.10.8[cite: 1]
+seaborn==0.13.2[cite: 1]
